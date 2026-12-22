@@ -1,4 +1,2 @@
 Capgemini project
-.\
-....
 
