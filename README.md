@@ -1,2 +1,1 @@
-Capgemini project,,,
-
+Capgemini project
